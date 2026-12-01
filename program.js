@@ -1241,8 +1241,21 @@
 // Challange-69
 // Write a javascript function that reverse a number
 
-function reverseNumber(num) {
-  console.log(num.toString().split("").reverse().join(""));
+// function reverseNumber(num) {
+//   console.log(num.toString().split("").reverse().join(""));
+// }
+
+// reverseNumber(12345);
+
+//Challange-70
+
+//write a javascript function that returns a passed string with letters in alphabetical order
+
+let string = "manas kumar lal";
+
+function reversal(string) {
+  return string.split("").sort().join("");
 }
 
-reverseNumber(12345);
+let result = reversal(string);
+console.log(result);
