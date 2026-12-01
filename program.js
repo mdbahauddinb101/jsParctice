@@ -1264,12 +1264,30 @@
 
 // write a javascript function that accepts a string as a parameter and converts the first letter of each word of this string in upper case.
 
-let string = "md bahauddin babu";
+// let string = "md bahauddin babu";
 
-const vapitalize = (string) => {
-  let resultarr = string.split(" ").map((item) => {
-    return item.charAt(0).toUpperCase() + item.slice(1);
-  });
-  return resultarr.join(" ");
-};
-console.log(vapitalize(string));
+// const vapitalize = (string) => {
+//   let resultarr = string.split(" ").map((item) => {
+//     return item.charAt(0).toUpperCase() + item.slice(1);
+//   });
+//   return resultarr.join(" ");
+// };
+// let result = vapitalize(string);
+// console.log(result);
+
+// Challange - 72
+
+//Write a javascript function to get  the first element of an array Passing a parameter "n" will return the first "n" elements of the array
+
+function getarrayElement(arr, n) {
+  if (!n) {
+    return arr[0];
+  } else if (n > arr.length) {
+    console.log("not found");
+  } else {
+    return arr.slice(0, n);
+  }
+}
+
+let result = getarrayElement([2, 5, 9, 1], 4);
+console.log(result);
