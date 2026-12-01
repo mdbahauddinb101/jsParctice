@@ -1279,15 +1279,39 @@
 
 //Write a javascript function to get  the first element of an array Passing a parameter "n" will return the first "n" elements of the array
 
-function getarrayElement(arr, n) {
-  if (!n) {
-    return arr[0];
-  } else if (n > arr.length) {
-    console.log("not found");
-  } else {
-    return arr.slice(0, n);
+// function getarrayElement(arr, n) {
+//   if (!n) {
+//     return arr[0];
+//   } else if (n > arr.length) {
+//     console.log("not found");
+//   } else {
+//     return arr.slice(0, n);
+//   }
+// }
+
+// let result = getarrayElement([2, 5, 9, 1], 4);
+// console.log(result);
+
+//Challange-7
+
+//Write a js function to get the number of occurances of each letter in specified string.
+
+let str = "Manas";
+
+function getOccur(str) {
+  let obj = {};
+
+  str.split("").forEach((item) => {
+    if (obj.hasOwnProperty(item)) {
+      obj[item]++;
+    } else {
+      console.log("nehi hai", obj[item]);
+      obj[item] = 1;
+    }
+  });
+  for (let key in obj) {
+    console.log(`${key} holo ${obj[key]} bar`);
   }
 }
 
-let result = getarrayElement([2, 5, 9, 1], 4);
-console.log(result);
+getOccur(str);
