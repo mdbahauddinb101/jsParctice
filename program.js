@@ -1251,11 +1251,25 @@
 
 //write a javascript function that returns a passed string with letters in alphabetical order
 
-let string = "manas kumar lal";
+// let string = "manas kumar lal";
 
-function reversal(string) {
-  return string.split("").sort().join("");
-}
+// function reversal(string) {
+//   return string.split(" ").sort().join(" ");
+// }
 
-let result = reversal(string);
-console.log(result);
+// let result = reversal(string);
+// console.log(result);
+
+//Challange -71
+
+// write a javascript function that accepts a string as a parameter and converts the first letter of each word of this string in upper case.
+
+let string = "md bahauddin babu";
+
+const vapitalize = (string) => {
+  let resultarr = string.split(" ").map((item) => {
+    return item.charAt(0).toUpperCase() + item.slice(1);
+  });
+  return resultarr.join(" ");
+};
+console.log(vapitalize(string));
