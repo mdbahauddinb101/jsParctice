@@ -10,6 +10,7 @@
 #grand-parent {
   padding: 20px;
   background-color: red;
+  width: 50%;
 }
 
 #parent {
@@ -20,4 +21,8 @@
 #child {
   padding: 5px;
   background-color: black;
+}
+
+.showbar {
+  display: none;
 }

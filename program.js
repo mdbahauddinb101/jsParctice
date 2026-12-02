@@ -1375,8 +1375,19 @@
 
 //How do you find the closest ancestor element that matches a selector
 
-let child = document.querySelector("#child");
+// let child = document.querySelector("#child");
 
-child.addEventListener("click", (e) => {
-  console.log(e.target.closest(".parent"));
+// child.addEventListener("click", (e) => {
+//   console.log(e.target.closest(".parent"));
+// });
+
+// Challange-79
+//How would you toggle a class an element when another element is clicked
+
+let parent = document.querySelector(".parent");
+
+let button = document.querySelector("button");
+
+button.addEventListener("click", function () {
+  parent.classList.toggle("showbar");
 });
