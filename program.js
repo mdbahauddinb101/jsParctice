@@ -1292,26 +1292,48 @@
 // let result = getarrayElement([2, 5, 9, 1], 4);
 // console.log(result);
 
-//Challange-7
+//Challange-73
 
 //Write a js function to get the number of occurances of each letter in specified string.
 
-let str = "Manas";
+// let str = "Manas";
 
-function getOccur(str) {
-  let obj = {};
+// function getOccur(str) {
+//   let obj = {};
 
-  str.split("").forEach((item) => {
-    if (obj.hasOwnProperty(item)) {
-      obj[item]++;
-    } else {
-      console.log("nehi hai", obj[item]);
-      obj[item] = 1;
-    }
-  });
-  for (let key in obj) {
-    console.log(`${key} holo ${obj[key]} bar`);
-  }
-}
+//   str.split("").forEach((item) => {
+//     if (obj.hasOwnProperty(item)) {
+//       obj[item]++;
+//     } else {
+//       console.log("nehi hai", obj[item]);
+//       obj[item] = 1;
+//     }
+//   });
+//   for (let key in obj) {
+//     console.log(`${key} holo ${obj[key]} bar`);
+//   }
+// }
 
-getOccur(str);
+// getOccur(str);
+
+//Challange -74
+
+//Write a javascript program to find the most frequent item of an array
+
+// 74/75 due..............................................
+
+// Challange-76
+// how can you updatae the DOM based on user input in real-time
+
+let name = document.querySelector("#name");
+let email = document.querySelector("#email");
+let nameValue = document.querySelector(".nameValue");
+let emailValue = document.querySelector(".emailValue");
+
+name.addEventListener("input", function (e) {
+  nameValue.innerText = e.target.value;
+});
+
+email.addEventListener("input", function (e) {
+  emailValue.innerText = e.target.value;
+});
