@@ -1342,31 +1342,41 @@
 
 //How would you handle form validation in real time and show error messages dynamically
 
-let name = document.querySelector("#name");
-let email = document.querySelector("#email");
+// let name = document.querySelector("#name");
+// let email = document.querySelector("#email");
 // let nameValue = document.querySelector(".nameValue");
 // let emailValue = document.querySelector(".emailValue");
-let form = document.querySelector("#form");
-let nameError = document.querySelector(".error1");
-let emailError = document.querySelector(".error2");
+// let form = document.querySelector("#form");
+// let nameError = document.querySelector(".error1");
+// let emailError = document.querySelector(".error2");
 
-name.addEventListener("input", function (e) {
-  let names = e.target.value;
-  if (names.length < 3) {
-    nameError.innerText = "name should be three characters long";
-  } else {
-    nameError.innerText = "";
-  }
-});
+// name.addEventListener("input", function (e) {
+//   let names = e.target.value;
+//   if (names.length < 3) {
+//     nameError.innerText = "name should be three characters long";
+//   } else {
+//     nameError.innerText = "";
+//   }
+// });
 
-email.addEventListener("input", function (e) {
-  let emails = e.target.value;
-  if (!emails.includes("@") || !emails.includes(".")) {
-    emailError.innerText = "email is invalid.";
-  } else {
-    emailError.innerText = "";
-  }
-});
-form.addEventListener("onSubmit", function (e) {
-  e.target.preventDefault;
+// email.addEventListener("input", function (e) {
+//   let emails = e.target.value;
+//   if (!emails.includes("@") || !emails.includes(".")) {
+//     emailError.innerText = "email is invalid.";
+//   } else {
+//     emailError.innerText = "";
+//   }
+// });
+// form.addEventListener("onSubmit", function (e) {
+//   e.target.preventDefault;
+// });
+
+// Challange-78
+
+//How do you find the closest ancestor element that matches a selector
+
+let child = document.querySelector("#child");
+
+child.addEventListener("click", (e) => {
+  console.log(e.target.closest(".parent"));
 });
