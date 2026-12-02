@@ -1325,15 +1325,48 @@
 // Challange-76
 // how can you updatae the DOM based on user input in real-time
 
+// let name = document.querySelector("#name");
+// let email = document.querySelector("#email");
+// let nameValue = document.querySelector(".nameValue");
+// let emailValue = document.querySelector(".emailValue");
+
+// name.addEventListener("input", function (e) {
+//   nameValue.innerText = e.target.value;
+// });
+
+// email.addEventListener("input", function (e) {
+//   emailValue.innerText = e.target.value;
+// });
+
+// Challange-77
+
+//How would you handle form validation in real time and show error messages dynamically
+
 let name = document.querySelector("#name");
 let email = document.querySelector("#email");
-let nameValue = document.querySelector(".nameValue");
-let emailValue = document.querySelector(".emailValue");
+// let nameValue = document.querySelector(".nameValue");
+// let emailValue = document.querySelector(".emailValue");
+let form = document.querySelector("#form");
+let nameError = document.querySelector(".error1");
+let emailError = document.querySelector(".error2");
 
 name.addEventListener("input", function (e) {
-  nameValue.innerText = e.target.value;
+  let names = e.target.value;
+  if (names.length < 3) {
+    nameError.innerText = "name should be three characters long";
+  } else {
+    nameError.innerText = "";
+  }
 });
 
 email.addEventListener("input", function (e) {
-  emailValue.innerText = e.target.value;
+  let emails = e.target.value;
+  if (!emails.includes("@") || !emails.includes(".")) {
+    emailError.innerText = "email is invalid.";
+  } else {
+    emailError.innerText = "";
+  }
+});
+form.addEventListener("onSubmit", function (e) {
+  e.target.preventDefault;
 });
